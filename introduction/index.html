@@ -48,28 +48,32 @@
 
     <section class="songs" aria-labelledby="songs-title">
       <h2 id="songs-title" class="section-title">Favorite Songs</h2>
-      <p class="section-note">Tap a song to play it on the page.</p>
+      <p class="section-note">Tap a song to open the player.</p>
 
       <div class="songs__list">
-        <button class="track" type="button" aria-pressed="false">
-          <span class="track__icon" aria-hidden="true">
-            <span class="eq"><i></i><i></i><i></i></span>
-          </span>
-          <span class="track__text">
-            <span class="track__title">Hooligan</span>
-            <span class="track__artist">BTS</span>
-          </span>
-        </button>
+        <div class="song">
+          <button class="track" type="button" aria-expanded="false"
+                  data-embed="track/20dAJsyno9ZoBLJtqgQnUI">
+            <span class="track__icon" aria-hidden="true"></span>
+            <span class="track__text">
+              <span class="track__title">Hooligan</span>
+              <span class="track__artist">BTS</span>
+            </span>
+          </button>
+          <div class="song__player" hidden></div>
+        </div>
 
-        <button class="track" type="button" aria-pressed="false">
-          <span class="track__icon" aria-hidden="true">
-            <span class="eq"><i></i><i></i><i></i></span>
-          </span>
-          <span class="track__text">
-            <span class="track__title">Set Me Free</span>
-            <span class="track__artist">FYA</span>
-          </span>
-        </button>
+        <div class="song">
+          <button class="track" type="button" aria-expanded="false"
+                  data-embed="track/4OtVQ2ZxS7yigIjGz5yKg1">
+            <span class="track__icon" aria-hidden="true"></span>
+            <span class="track__text">
+              <span class="track__title">Set Me Free</span>
+              <span class="track__artist">FYA</span>
+            </span>
+          </button>
+          <div class="song__player" hidden></div>
+        </div>
       </div>
     </section>
 
