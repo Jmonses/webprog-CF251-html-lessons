@@ -1,157 +1,91 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
- <meta charset="utf-8">
- <meta name="viewport" content="width=device-width, initial-scale=1">
-
- <title>Personal Profile Web Page</title>
-
- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
- <link rel="stylesheet" href="css/style.css">
-
- <style>
- body{
- background-color:#111111;
- color:white;
- font-family:Arial, sans-serif;
- }
-
- .hero{
- background:linear-gradient(
- rgba(0,0,0,0.7),
- rgba(0,0,0,0.8)
- );
- text-align:center;
- padding:80px 20px;
- border-bottom:4px solid #e63946;
- }
-
- .hero h1{
- font-size:60px;
- font-weight:bold;
- margin-bottom:10px;
- color:white;
- }
-
- .hero p{
- color:#b0b0b0;
- font-size:18px;
- }
-
- .card-box{
- background:#1c1c1c;
- color:white;
- padding:25px;
- margin-top:20px;
- border-radius:10px;
- border-left:5px solid #e63946;
- height:100%;
- }
-
- .card-box h5{
- color:#e63946;
- }
-
- .gallery{
- text-align:center;
- margin-top:40px;
- }
-
- .gallery img{
- width:300px;
- border-radius:10px;
- border:3px solid #444;
- box-shadow:0 0 20px rgba(230,57,70,0.4);
- }
-
- .section-title{
- color:#e63946;
- margin-bottom:20px;
- text-align:center;
- }
-
- .track{
- cursor:pointer;
- transition:0.3s;
- }
-
- .track.is-playing{
- box-shadow:0 0 20px rgba(230,57,70,0.6);
- }
- </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Johnrei Monses | Personal Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500&family=Noto+Serif+KR:wght@600;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/grid.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/rwd.css">
+  <script src="js/myScript.js" defer></script>
 </head>
-
 <body>
 
- <div class="hero">
- <h1>JOHNREI MONSES</h1>
- <p>IT Student • Future Cybersecurity Professional</p>
- </div>
+  <header class="hero">
+    <span class="hero__hangul" aria-hidden="true">아리랑</span>
+    <div class="wrap hero__inner">
+      <h1 class="hero__name">Johnrei Monses</h1>
+      <p class="hero__role">IT Student<br>Future Cybersecurity Professional</p>
+    </div>
+  </header>
 
- <div class="container mt-5">
+  <main class="wrap">
 
- <div class="row g-4">
+    <section class="grid" aria-label="Profile">
+      <article class="strip col-7">
+        <h2>About Me</h2>
+        <p>Personal Profile Web Page</p>
+      </article>
 
- <div class="col-md-6">
- <div class="card-box">
- <h5>About Me</h5>
- Personal Profile Web Page
- </div>
- </div>
+      <article class="strip col-5">
+        <h2>Education / Achievements</h2>
+        <p>Senior High School Graduate.</p>
+      </article>
 
- <div class="col-md-6">
- <div class="card-box">
- <h5>Education / Achievements</h5>
- Senior High School Graduate.
- </div>
- </div>
+      <article class="strip col-5">
+        <h2>IT Experience</h2>
+        <p>No IT experience yet, but I have learned Java, CSS, HTML, and Python.</p>
+      </article>
 
- <div class="col-md-6">
- <div class="card-box">
- <h5>IT Experience</h5>
- No IT experience yet, but I have learned Java, CSS, HTML, and Python.
- </div>
- </div>
+      <article class="strip col-7">
+        <h2>Hobbies &amp; Interests</h2>
+        <p>Playing games, sleeping, and exploring the world.</p>
+      </article>
+    </section>
 
- <div class="col-md-6">
- <div class="card-box">
- <h5>Hobbies & Interests</h5>
- Playing games, sleeping, and exploring the world.
- </div>
- </div>
+    <section class="songs" aria-labelledby="songs-title">
+      <h2 id="songs-title" class="section-title">Favorite Songs</h2>
+      <p class="section-note">Tap a song to play it on the page.</p>
 
- <div class="col-md-6">
- <div class="card-box track" role="button" aria-pressed="false">
- <h5>Favorite Song</h5>
- Artist: BTS<br>
- Song: Hooligan
- </div>
- </div>
+      <div class="songs__list">
+        <button class="track" type="button" aria-pressed="false">
+          <span class="track__icon" aria-hidden="true">
+            <span class="eq"><i></i><i></i><i></i></span>
+          </span>
+          <span class="track__text">
+            <span class="track__title">Hooligan</span>
+            <span class="track__artist">BTS</span>
+          </span>
+        </button>
 
- <div class="col-md-6">
- <div class="card-box track" role="button" aria-pressed="false">
- <h5>Favorite Song</h5>
- Artist: FYA<br>
- Song: Set Me Free
- </div>
- </div>
+        <button class="track" type="button" aria-pressed="false">
+          <span class="track__icon" aria-hidden="true">
+            <span class="eq"><i></i><i></i><i></i></span>
+          </span>
+          <span class="track__text">
+            <span class="track__title">Set Me Free</span>
+            <span class="track__artist">FYA</span>
+          </span>
+        </button>
+      </div>
+    </section>
 
- </div>
+    <section class="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title" class="section-title">Picture Gallery</h2>
+      <figure class="frame">
+        <img src="images/Monsi.jfif" alt="Portrait of Johnrei Monses in a black suit">
+        <figcaption>Johnrei Monses</figcaption>
+      </figure>
+    </section>
 
- <div class="gallery">
- <h3 class="section-title">Picture Gallery</h3>
+  </main>
 
- <img src="images/Monsi.jfif" alt="Picture">
- </div>
-
- </div>
-
- <footer style="text-align:center;margin-top:30px;color:#999;">
- © <span id="year"></span> Johnrei Monses
- </footer>
-
- <script src="js/myScript.js"></script>
- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Johnrei Monses</p>
+  </footer>
 
 </body>
 </html>
