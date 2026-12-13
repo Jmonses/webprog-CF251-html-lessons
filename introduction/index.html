@@ -1,95 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Johnrei Monses | Personal Profile</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500&family=Noto+Serif+KR:wght@600;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/grid.css">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/rwd.css">
-  <script src="js/myScript.js" defer></script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Johnrei Monses | Personal Profile</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500&family=Noto+Serif+KR:wght@600;900&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="css/grid.css">
+ <link rel="stylesheet" href="css/style.css">
+ <link rel="stylesheet" href="css/rwd.css">
+ <script src="js/myScript.js" defer></script>
 </head>
 <body>
 
-  <header class="hero">
-    <span class="hero__hangul" aria-hidden="true">아리랑</span>
-    <div class="wrap hero__inner">
-      <h1 class="hero__name">Johnrei Monses</h1>
-      <p class="hero__role">IT Student<br>Future Cybersecurity Professional</p>
-    </div>
-  </header>
+ <header class="hero">
+ <span class="hero__hangul" aria-hidden="true">아리랑</span>
+ <div class="wrap hero__inner">
+ <h1 class="hero__name">Johnrei Monses</h1>
+ <p class="hero__role">IT Student<br>Future Cybersecurity Professional</p>
+ </div>
+ </header>
 
-  <main class="wrap">
+ <main class="wrap">
 
-    <section class="grid" aria-label="Profile">
-      <article class="strip col-7">
-        <h2>About Me</h2>
-        <p>Personal Profile Web Page</p>
-      </article>
+ <section class="grid" aria-label="Profile">
+ <article class="strip col-7">
+ <h2>About Me</h2>
+ <p>Personal Profile Web Page</p>
+ </article>
 
-      <article class="strip col-5">
-        <h2>Education / Achievements</h2>
-        <p>Senior High School Graduate.</p>
-      </article>
+ <article class="strip col-5">
+ <h2>Education / Achievements</h2>
+ <p>Senior High School Graduate.</p>
+ </article>
 
-      <article class="strip col-5">
-        <h2>IT Experience</h2>
-        <p>No IT experience yet, but I have learned Java, CSS, HTML, and Python.</p>
-      </article>
+ <article class="strip col-5">
+ <h2>IT Experience</h2>
+ <p>No IT experience yet, but I have learned Java, CSS, HTML, and Python.</p>
+ </article>
 
-      <article class="strip col-7">
-        <h2>Hobbies &amp; Interests</h2>
-        <p>Playing games, sleeping, and exploring the world.</p>
-      </article>
-    </section>
+ <article class="strip col-7">
+ <h2>Hobbies &amp; Interests</h2>
+ <p>Playing games, sleeping, and exploring the world.</p>
+ </article>
+ </section>
 
-    <section class="songs" aria-labelledby="songs-title">
-      <h2 id="songs-title" class="section-title">Favorite Songs</h2>
-      <p class="section-note">Tap a song to open the player.</p>
+ <section class="songs" aria-labelledby="songs-title">
+ <h2 id="songs-title" class="section-title">Favorite Songs</h2>
+ <p class="section-note">Tap a song to open the player.</p>
 
-      <div class="songs__list">
-        <div class="song">
-          <button class="track" type="button" aria-expanded="false"
-                  data-embed="track/20dAJsyno9ZoBLJtqgQnUI">
-            <span class="track__icon" aria-hidden="true"></span>
-            <span class="track__text">
-              <span class="track__title">Hooligan</span>
-              <span class="track__artist">BTS</span>
-            </span>
-          </button>
-          <div class="song__player" hidden></div>
-        </div>
+ <div class="songs__list">
+ <div class="song">
+ <button class="track" type="button" aria-expanded="false"
+ data-embed="track/20dAJsyno9ZoBLJtqgQnUI">
+ <span class="track__icon" aria-hidden="true"></span>
+ <span class="track__text">
+ <span class="track__title">Hooligan</span>
+ <span class="track__artist">BTS</span>
+ </span>
+ </button>
+ <div class="song__player" hidden></div>
+ </div>
 
-        <div class="song">
-          <button class="track" type="button" aria-expanded="false"
-                  data-embed="track/4OtVQ2ZxS7yigIjGz5yKg1">
-            <span class="track__icon" aria-hidden="true"></span>
-            <span class="track__text">
-              <span class="track__title">Set Me Free</span>
-              <span class="track__artist">TWICE</span>
-            </span>
-          </button>
-          <div class="song__player" hidden></div>
-        </div>
-      </div>
-    </section>
+ <div class="song">
+ <button class="track" type="button" aria-expanded="false"
+ data-embed="track/4OtVQ2ZxS7yigIjGz5yKg1">
+ <span class="track__icon" aria-hidden="true"></span>
+ <span class="track__text">
+ <span class="track__title">Set Me Free</span>
+ <span class="track__artist">TWICE</span>
+ </span>
+ </button>
+ <div class="song__player" hidden></div>
+ </div>
+ </div>
+ </section>
 
-    <section class="gallery" aria-labelledby="gallery-title">
-      <h2 id="gallery-title" class="section-title">Picture Gallery</h2>
-      <figure class="frame">
-        <img src="images/Monsi.jfif" alt="Portrait of Johnrei Monses in a black suit">
-        <figcaption>Johnrei Monses</figcaption>
-      </figure>
-    </section>
+ <section class="gallery" aria-labelledby="gallery-title">
+ <h2 id="gallery-title" class="section-title">Picture Gallery</h2>
+ <figure class="frame">
+ <img src="images/Monsi.jfif" alt="Portrait of Johnrei Monses in a black suit">
+ <figcaption>Johnrei Monses</figcaption>
+ </figure>
+ </section>
 
-  </main>
+ <section>
+ <h1>Example 'v-for' to create images and text</h1>
+ <p>The 'v-for' directive is used to create images and text based on the 'manyFoods' array in the Vue instance.</p>
 
-  <footer class="footer">
-    <p>&copy; <span id="year">2026</span> Johnrei Monses</p>
-  </footer>
+ <div id="foodApp">
+ <div>
+ <figure v-for="x in manyFoods">
+ <img v-bind:src="x.url">
+ <figcaption>{{ x.name }}</figcaption>
+ </figure>
+ </div>
+ </div>
+ </section>
+
+ </main>
+
+ <footer class="footer">
+ <p>&copy; <span id="year">2026</span> Johnrei Monses</p>
+ </footer>
+
+ <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+ <script>
+ const foodApp = Vue.createApp({
+ data() {
+ return {
+ manyFoods: [
+ {name: 'Burrito', url: 'https://www.w3schools.com/vue/img_burrito.svg'},
+ {name: 'Salad', url: 'https://www.w3schools.com/vue/img_salad.svg'},
+ {name: 'Cake', url: 'https://www.w3schools.com/vue/img_cake.svg'},
+ {name: 'Soup', url: 'https://www.w3schools.com/vue/img_soup.svg'},
+ {name: 'Fish', url: 'https://www.w3schools.com/vue/img_fish.svg'},
+ {name: 'Pizza', url: 'https://www.w3schools.com/vue/img_pizza.svg'},
+ {name: 'Rice', url: 'https://www.w3schools.com/vue/img_rice.svg'}
+ ]
+ }
+ }
+ })
+
+ foodApp.mount('#foodApp')
+ </script>
 
 </body>
 </html>
