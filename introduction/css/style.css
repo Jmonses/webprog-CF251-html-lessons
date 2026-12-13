@@ -225,27 +225,35 @@ main { padding-top: clamp(2.5rem, 6vw, 4rem); padding-bottom: 3rem; }
   .track { transition: none; }
 }
 
+#foodApp {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 20px auto;
+}
+
 #foodApp > div {
-    border: solid black 1px;
-    width: 80%;
-    padding: 10px;
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-around;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    margin: 0 auto;
 }
 
 #foodApp figure {
     width: 80px;
     padding: 10px;
-    margin: 10px;
+    margin: 0;
     background-color: lightskyblue;
     border-radius: 5px;
 }
 
-#foodApp figcaption {
-    text-align: center;
-}
-
 #foodApp img {
     width: 100%;
+}
+
+#foodApp figcaption {
+    text-align: center;
 }
