@@ -22,75 +22,6 @@
  </div>
  </header>
 
- <section class="guestbook" id="guestbook">
-
- <div class="guestbook-container">
-
-  <div class="guestbook-label">
-   <span>GUESTBOOK</span>
-  </div>
-
-  <div class="guestbook-content">
-
-   <h2>Leave a note, or tell me what you think of the site.</h2>
-
-   <div class="guestbook-grid">
-
-    <form id="guestbookForm">
-
-     <label for="guestName">YOUR NAME</label>
-     <input type="text" id="guestName" maxlength="60" required>
-
-     <label for="guestType">I AM A...</label>
-     <select id="guestType">
-      <option value="Classmate">Classmate</option>
-      <option value="Friend">Friend</option>
-      <option value="Teacher">Teacher</option>
-      <option value="Visitor">Visitor</option>
-     </select>
-
-     <label for="guestRating">HOW DO YOU LIKE MY WEBSITE?</label>
-     <select id="guestRating">
-      <option value="5">5 - Awesome</option>
-      <option value="4">4 - Great</option>
-      <option value="3">3 - Good</option>
-      <option value="2">2 - Fair</option>
-      <option value="1">1 - Needs Improvement</option>
-     </select>
-
-     <label for="guestComment">COMMENT</label>
-     <textarea id="guestComment" maxlength="1000" required></textarea>
-
-     <button type="submit">Sign the guestbook</button>
-
-    </form>
-
-    <div class="guestbook-entries">
-
-     <h3>
-      Guestbook (<span id="guestCount">0</span>)
-      · Average rating:
-      <span id="averageRating">-</span>
-     </h3>
-
-     <div id="guestbookList">
-      <p>No entries yet. Be the first to sign!</p>
-     </div>
-
-     <p class="guestbook-note">
-      Entries are saved only in your own browser.
-     </p>
-
-    </div>
-
-   </div>
-
-  </div>
-
- </div>
-
-</section>
- 
  <main class="wrap">
 
  <section class="grid" aria-label="Profile">
@@ -154,7 +85,6 @@
  </figure>
  </section>
 
-
  <div id="foodApp">
  <div>
  <figure v-for="x in manyFoods">
@@ -163,6 +93,74 @@
  </figure>
  </div>
  </div>
+
+ <section class="guestbook" id="guestbook">
+
+ <div class="guestbook-container">
+
+ <div class="guestbook-label">
+ <span>GUESTBOOK</span>
+ </div>
+
+ <div class="guestbook-content">
+
+ <h2>Leave a note, or tell me what you think of the site.</h2>
+
+ <div class="guestbook-grid">
+
+ <form id="guestbookForm">
+
+ <label for="guestName">YOUR NAME</label>
+ <input type="text" id="guestName" maxlength="60" required>
+
+ <label for="guestType">I AM A...</label>
+ <select id="guestType">
+ <option value="Classmate">Classmate</option>
+ <option value="Friend">Friend</option>
+ <option value="Teacher">Teacher</option>
+ <option value="Visitor">Visitor</option>
+ </select>
+
+ <label for="guestRating">HOW DO YOU LIKE MY WEBSITE?</label>
+ <select id="guestRating">
+ <option value="5">5 - Awesome</option>
+ <option value="4">4 - Great</option>
+ <option value="3">3 - Good</option>
+ <option value="2">2 - Fair</option>
+ <option value="1">1 - Needs Improvement</option>
+ </select>
+
+ <label for="guestComment">COMMENT</label>
+ <textarea id="guestComment" maxlength="1000" required></textarea>
+
+ <button type="submit">Sign the guestbook</button>
+
+ </form>
+
+ <div class="guestbook-entries">
+
+ <h3>
+ Guestbook (<span id="guestCount">0</span>)
+ · Average rating:
+ <span id="averageRating">-</span>
+ </h3>
+
+ <div id="guestbookList">
+ <p>No entries yet. Be the first to sign!</p>
+ </div>
+
+ <p class="guestbook-note">
+ Entries are saved only in your own browser.
+ </p>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
  </section>
 
  </main>
