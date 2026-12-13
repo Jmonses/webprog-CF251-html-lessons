@@ -257,3 +257,185 @@ main { padding-top: clamp(2.5rem, 6vw, 4rem); padding-bottom: 3rem; }
 #foodApp figcaption {
     text-align: center;
 }
+
+.guestbook {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 60px 20px;
+    margin: 60px auto;
+    font-family: Arial, sans-serif;
+}
+
+.guestbook-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.guestbook-label {
+    text-align: center;
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #ff3045;
+}
+
+.guestbook-label span {
+    display: inline-block;
+    border-top: 2px solid #d71930;
+    padding-top: 15px;
+}
+
+.guestbook-content h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #ff3045;
+}
+
+.guestbook-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+#guestbookForm {
+    display: flex;
+    flex-direction: column;
+    background-color: #f3eee4;
+    padding: 25px;
+    border-left: 4px solid #d71930;
+    box-shadow: 6px 6px 0 #650b17;
+    min-width: 0;
+}
+
+#guestbookForm label {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    color: #b00020;
+}
+
+#guestbookForm input,
+#guestbookForm select,
+#guestbookForm textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 1px solid #c8bdb5;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #111111;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+#guestbookForm textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+#guestbookForm input:focus,
+#guestbookForm select:focus,
+#guestbookForm textarea:focus {
+    outline: 2px solid #d71930;
+    border-color: #d71930;
+}
+
+#guestbookForm button {
+    background-color: #d71930;
+    color: #ffffff;
+    border: none;
+    padding: 15px 25px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    align-self: flex-start;
+    transition: background-color 0.3s ease;
+}
+
+#guestbookForm button:hover {
+    background-color: #a50e23;
+}
+
+.guestbook-entries {
+    background-color: #f3eee4;
+    padding: 25px;
+    border-left: 4px solid #d71930;
+    box-shadow: 6px 6px 0 #650b17;
+    color: #111111;
+    min-width: 0;
+}
+
+.guestbook-entries h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: normal;
+    color: #b00020;
+    margin-bottom: 20px;
+}
+
+#guestbookList {
+    margin-top: 20px;
+}
+
+#guestbookList p {
+    font-size: 15px;
+    color: #111111;
+}
+
+.guestbook-note {
+    color: #555555;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+.guest-entry {
+    background-color: #ffffff;
+    padding: 20px;
+    border-left: 3px solid #d71930;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+.guest-entry h4 {
+    margin: 0 0 10px;
+    color: #b00020;
+}
+
+.guest-entry p {
+    color: #111111;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .guestbook {
+        padding: 40px 15px;
+    }
+
+    .guestbook-container {
+        grid-template-columns: 1fr;
+    }
+
+    .guestbook-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .guestbook-content h2 {
+        font-size: 26px;
+    }
+
+    #guestbookForm,
+    .guestbook-entries {
+        padding: 20px;
+    }
+
+}
